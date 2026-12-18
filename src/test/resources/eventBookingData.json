@@ -1,0 +1,26 @@
+[
+  {
+    "titlePrefix": "AI Workshop",
+    "description": "Hands-on workshop on building AI applications",
+    "city": "Hyderabad",
+    "venue": "T-Hub",
+    "dateTime": "2027-06-26T10:00",
+    "price": "1800",
+    "totalSeats": "60",
+    "fullName": "Arjun Reddy",
+    "email": "arjun.reddy@example.com",
+    "phone": "9000011111"
+  },
+  {
+    "titlePrefix": "Book Fair",
+    "description": "Book fair with author talks and signing sessions",
+    "city": "Delhi",
+    "venue": "Bharat Mandapam",
+    "dateTime": "2027-07-03T11:00",
+    "price": "100",
+    "totalSeats": "1000",
+    "fullName": "Meera Sharma",
+    "email": "meera.sharma@example.com",
+    "phone": "9000022222"
+  }
+]
