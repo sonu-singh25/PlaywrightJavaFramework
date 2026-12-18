@@ -30,13 +30,13 @@ public class TestBase {
         String browser1=System.getProperty("browser")!=null? System.getProperty("browser"): properties.getProperty("browser");
         String envName=System.getProperty("env")!=null? System.getProperty("env"): properties.getProperty("env");
         if(browser1.equalsIgnoreCase("chrome")) {
-            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(true));
         }
         else if (browser1.equalsIgnoreCase("webkit")){
-            browser=playwright.webkit().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser=playwright.webkit().launch(new BrowserType.LaunchOptions().setHeadless(true));
         }
         else if (browser1.equalsIgnoreCase("firefox")){
-            browser=playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser=playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(true));
         }
         else {
 
