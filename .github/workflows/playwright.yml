@@ -4,6 +4,25 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      browser:
+        description: 'Browser to run tests on' # my guess
+        required: true                         # my guess
+        default: 'safari'                      # my guess
+        type: choice
+        options:
+          - chrome
+          - firefox
+          - safari
+      environment:
+        description: 'Environment to run tests against'
+        required: true
+        default: 'prod'
+        type: choice
+        options:
+          - qa
+          - prod
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -18,4 +37,4 @@ jobs:
     - name: Ensure browsers are installed
       run: mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="install --with-deps"
     - name: Run tests
-      run: mvn test -Dbrowser=chrome
+      run: mvn test -Dbrowser={{ github.event.inputs.browser}} -Denv={{ github.event.inputs.environment}}
